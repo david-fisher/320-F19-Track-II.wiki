@@ -2,8 +2,8 @@
 
 Members
 
-* **Team Leader** - Dasha Garkavtseva
-* **Customer Liason** - Annabel Schnider
-* **Integration Liason** - Chen Xie
-* **Wild Card** - Ming Chen
-* **Secretary** - Kyaw Htet
+* **Team Leader** - Dasha Garkavtseva           (dgarkavtseva@umass.edu)
+* **Customer Liason** - Annabel Schnider        (aeschneider@umass.edu)
+* **Integration Liason** - Chen Xie             (chenxie@umass.edu)
+* **Wild Card** - Ming Chen                     (cmingweic@umass.edu)
+* **Secretary** - Kyaw Htet                     (khtet@umass.edu)
