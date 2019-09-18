@@ -2,7 +2,7 @@
 
 ### Members:  
 | Member Name | Position | Email 
-| --- | --- |
+| --- | --- | --- |
 | Vigneshsai Roshan | Team Leader |
 | Qisen Luan | Secretary |
 | Will Murphey | Integration | wmurphy@umass.edu 
