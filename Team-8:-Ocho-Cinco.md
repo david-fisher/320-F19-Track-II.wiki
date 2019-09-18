@@ -5,6 +5,6 @@
 | --- | --- | --- |
 | Vigneshsai Roshan | Team Leader |
 | Qisen Luan | Secretary |
-| Will Murphey | Integration | wmurphy@umass.edu 
+| Will Murphy | Integration | wmurphy@umass.edu 
 | David Giang | Wild Card |
 | Nathan Ng | Customer |
