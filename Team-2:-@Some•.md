@@ -4,5 +4,5 @@
 | --- | --- | ---
 | Eric Teall | Team Leader | eteall@umass.edu
 | James Swingle | Secretary | jswingle@umass.edu
-| Vinay Ramesh | Integration Liason | vramesh@umass.edu
-| Jason Xiao | Customer Liason | jxiao@umass.edu
+| Vinay Ramesh | Integration Liaison | vramesh@umass.edu
+| Jason Xiao | Customer Liaison | jxiao@umass.edu
