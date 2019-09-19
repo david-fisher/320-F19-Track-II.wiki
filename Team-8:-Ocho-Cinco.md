@@ -5,8 +5,8 @@
 | --- | --- | --- |
 | Vigneshsai Roshan | Team Leader | vande@umass.edu
 | Qisen Luan | Secretary | qluan@umass.edu
-| Will Murphy | Integration | wmurphy@umass.edu 
+| Will Murphy | Integration Liaison | wmurphy@umass.edu 
 | David Giang | Wild Card | dgiang@umass.edu
-| Nathan Ng | Customer | nng@umass.edu
+| Nathan Ng | Customer Liaison | nng@umass.edu
 
 Team Agenda
