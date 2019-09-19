@@ -1,4 +1,4 @@
-# Team 2: @Some•
+### We'll come up with a better name at some point. 
 
 | Members | Role | Email
 | --- | --- | ---
