@@ -7,3 +7,4 @@ Members
 * **Integration Liason** - Chen Xie             (chenxie@umass.edu)
 * **Wild Card** - Ming Chen                     (mingweic@umass.edu)
 * **Secretary** - Kyaw Htet                     (khtet@umass.edu)
+
