@@ -10,3 +10,4 @@
 | Nathan Ng | Customer Liaison | nng@umass.edu
 
 Team Agenda
+[Requirement Docs](https://docs.google.com/document/d/1-tXQF4NkElsO86LixDjrNvjLnKqp63Tum-cLhOtGrag/edit)
