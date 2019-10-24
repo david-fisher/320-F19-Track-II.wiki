@@ -11,3 +11,4 @@
 
 Team Agenda
 [Requirement Docs](https://docs.google.com/document/d/1-tXQF4NkElsO86LixDjrNvjLnKqp63Tum-cLhOtGrag/edit)
+[High Level Design Docs](https://docs.google.com/document/d/1l6fJYnp3EjP2jFIsV8RH9ZOcM1oQPvkOkdf2PADt6mM/edit?usp=sharing)
