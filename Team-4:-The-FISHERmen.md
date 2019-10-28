@@ -6,3 +6,4 @@
 | [Charles Cao](https://github.com/charlescao460)       |   Integration Liaison |
 | [Samuel Baltrus](https://github.com/srbalt)                     |   Team Leader      |
 
+[Document - High Level Design](https://docs.google.com/document/d/1a_dlTCEQpQQDsuyVr9zZ4c4955D420r8TKCfOHKhnO4/edit?usp=sharing)
