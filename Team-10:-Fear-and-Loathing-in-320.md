@@ -5,3 +5,6 @@
 | Matthew Brooks | Integration Liaison | matthewbrook@umass.edu | maristopher
 | Jack McDonough | Customer Liaison | jjmcdonough@umass.edu | j-mcdonough
 | Aaron Quang | Chief of Loathing | aaronquang@umass.edu | Internlol
+
+High-Level Design Doc
+https://docs.google.com/document/d/10r1XL9qb26RFTUNR2157w1AV3SJ4LFMCozULgkJstT4/edit?usp=sharing
