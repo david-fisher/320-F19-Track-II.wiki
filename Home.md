@@ -4,9 +4,9 @@ Each team on the track should create a top-level page for their team here. Inclu
 
 ## Component Assignments
 
-Android Mobile App -- Wild Card
+Android Mobile App -- B3ANS
 
-Web UI -- @some.
+Web UI -- The Fellas
 
 All things cloud -- Fear and Loathing in 320
 
