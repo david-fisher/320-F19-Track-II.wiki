@@ -10,6 +10,6 @@
 
 [Cloud Price Guide](https://docs.google.com/document/d/1XxQg0BROruQQVlvCe-1A8QVvkooIlPmMYiomD_Zk94g/edit)
 
-[API Gateway 1](https://drive.google.com/file/d/1fzhGxHFnvf9-bacquJVKkUrt9SCEVIuq/view?usp=sharing)
+[API Gateway 1](https://drive.google.com/file/d/1hVfqHRbSyguIgS8Xx_oFIn0GNM89OSo5/view?usp=sharing)
 
-[API Gateway 2](https://drive.google.com/open?id=1AVjOM9wvK7qDH5bOznD3ZEVQXEWcU1wQ)
+[API Gateway 2](https://drive.google.com/file/d/1hhWqkJm7vTk07-Xkr-dV7nzVaYJ0NDIv/view?usp=sharing)
